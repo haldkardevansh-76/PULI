@@ -2,11 +2,11 @@
 
 **Three tigers. One move.** A 20-level, mobile-first strategy game based on the traditional board game *Aadu Puli Attam* (Lambs and Tigers).
 
-[![Deployments](https://img.shields.io/badge/deployed-Vercel-black?logo=vercel)](https://puli-dusky.vercel.app)
+[![Deployments](https://img.shields.io/badge/deployed-Vercel-black?logo=vercel)](https://puli-snowy.vercel.app)
 
 ## Live
 
-**Play it:** https://puli-dusky.vercel.app
+**Play it:** https://puli-snowy.vercel.app
 
 ## How to play
 
