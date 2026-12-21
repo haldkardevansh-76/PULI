@@ -1,0 +1,10 @@
+/target:winexe
+/optimize+
+/debug-
+/out:PULI.exe
+/resource:index.html,PuliLauncher.index.html
+/win32manifest:app.manifest
+/r:System.dll
+/r:System.Windows.Forms.dll
+Launcher.cs
+AssemblyInfo.cs
